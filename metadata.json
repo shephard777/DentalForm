@@ -1,0 +1,8 @@
+
+{
+  "name": "DentalFlow Patient Portal",
+  "description": "A comprehensive patient portal for dental clinics featuring appointment scheduling, medical history, bill payments, and document management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
